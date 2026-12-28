@@ -19,9 +19,14 @@ The same map zipped: [C&C_HourglassPad3.zip](https://github.com/TheScottishHero/
 - Hand of Nod 12 m further west, tower of the Airstrip 12 m further east. The runway, the Nod Refinery and the Nod Power Plant stay where they were
 - The cliffs moved with them, so the buildings stand as far from the side walls as before
 - Two guard towers, one on each side of the Advanced Guard Tower
+- Nod has its two turrets, one on each side of the Obelisk, where the original map has them. So each side has its big defence and two small ones
 - Both harvesters drive round the pads
 
-![The guard towers](pictures/guard-towers.jpg)
+| GDI: two guard towers | Nod: two turrets |
+|---|---|
+| ![The guard towers](pictures/guard-towers.jpg) | ![The two Nod turrets beside the Obelisk](pictures/nod-turrets.jpg) |
+
+![A Nod turret close up](pictures/nod-turret-close.jpg)
 
 ## To play it
 
