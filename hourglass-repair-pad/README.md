@@ -2,7 +2,9 @@
 
 A fan edit of Hourglass, one of the maps that come with C&C Renegade. Everything is as in the original except the two bases.
 
-**Download: [C&C_HourglassPad3.zip](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/hourglass-repair-pad/C%26C_HourglassPad3.zip)** (3 MB)
+**Download the map, ready to play: [C&C_HourglassPad3.mix](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/hourglass-repair-pad/C%26C_HourglassPad3.mix)**
+
+The same map zipped: [C&C_HourglassPad3.zip](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/hourglass-repair-pad/C%26C_HourglassPad3.zip)
 
 | Before | After |
 |---|---|
@@ -23,7 +25,7 @@ A fan edit of Hourglass, one of the maps that come with C&C Renegade. Everything
 
 ## To play it
 
-1. Unzip the file.
+1. Download the `.mix` (or unzip the zip).
 2. Put `C&C_HourglassPad3.mix` in the `Data` folder of Renegade. The original Hourglass stays as it is.
 3. Start a LAN game and choose the map.
 
