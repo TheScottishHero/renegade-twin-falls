@@ -42,4 +42,4 @@ You need your own copy of Command & Conquer Renegade. The map uses the game's ow
 
 ## Also here
 
-[Hourglass with a GDI repair pad](hourglass-repair-pad/): the game's own Hourglass with a wider GDI base.
+[Hourglass with repair pads](hourglass-repair-pad/): the game's own Hourglass with a repair pad in each base.
