@@ -39,3 +39,7 @@ It passes all 34 of its automatic checks. This version has not been played in th
 The older version 2 is still here: [C&C_Twinfalls10.zip](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/C%26C_Twinfalls10.zip).
 
 You need your own copy of Command & Conquer Renegade. The map uses the game's own models and textures, which belong to Electronic Arts. This is an unofficial fan map, not made or approved by EA.
+
+## Also here
+
+[Hourglass with a GDI repair pad](hourglass-repair-pad/): the game's own Hourglass with a wider GDI base.
