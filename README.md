@@ -2,7 +2,7 @@
 
 A fan-made GDI against Nod multiplayer map. A green valley at dusk falls from both bases to a lake.
 
-**Download: [C&C_Twinfalls10.zip](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/C%26C_Twinfalls10.zip)** (10 MB)
+**Download: [C&C_Twinfalls16.zip](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/C%26C_Twinfalls16.zip)** (8 MB)
 
 ![The lake and the north waterfall](pictures/1.jpg)
 
@@ -22,11 +22,20 @@ A fan-made GDI against Nod multiplayer map. A green valley at dusk falls from bo
 ## To play it
 
 1. Unzip the file.
-2. Put `C&C_Twinfalls10.mix` in the `Data` folder of Renegade.
+2. Put `C&C_Twinfalls16.mix` in the `Data` folder of Renegade.
 3. Start a LAN game and choose the map.
 
 ## Status
 
-**Test version 2.** The green glow round the Tiberium no longer floats over the grass. It passes all 32 of its automatic checks (no gaps, nothing floating, harvester routes, fair distances), but nobody has played it in the game yet. The pictures are drawn from the map file, not taken in the game.
+**Test version 3 (Twin Falls 16).**
+
+- Made to run smoother by the tunnels and the lake: 43 % less to draw than version 2
+- The waterfalls now run down (they ran up)
+- Nothing blocks the doors of the base buildings or the ways into the bases any more
+- Loose crates and drums that stood about for no reason are gone
+
+It passes all 34 of its automatic checks. This version has not been played in the game yet, so how much smoother it runs is still to be seen. The pictures are drawn from the map file of version 2, not taken in the game.
+
+The older version 2 is still here: [C&C_Twinfalls10.zip](https://github.com/TheScottishHero/renegade-twin-falls/raw/main/C%26C_Twinfalls10.zip).
 
 You need your own copy of Command & Conquer Renegade. The map uses the game's own models and textures, which belong to Electronic Arts. This is an unofficial fan map, not made or approved by EA.
